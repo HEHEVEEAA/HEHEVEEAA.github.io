@@ -115,6 +115,9 @@ a:hover { text-decoration-color: var(--xt); }
   padding: 0.55rem 0.2rem 0.15rem; font-size: 0.9375rem; font-stretch: var(--narrow); font-weight: 500; color: var(--dim);
 }
 .plate--wide img { aspect-ratio: 21 / 9; }
+/* The portrait on the About page: narrower, and kept at the photograph's own shape. */
+.plate--portrait { justify-self: end; width: min(100%, 21rem); }
+.plate--portrait img { height: auto; aspect-ratio: 1094 / 1280; object-position: 50% 25%; }
 
 /* Home: the name on the left, the aircraft being built on the right, the four steps underneath. */
 .sky--home {
@@ -321,6 +324,7 @@ a:hover .blade--ccw, a:focus-visible .blade--ccw { animation-direction: reverse;
   .flightline li:nth-child(odd) a { padding-left: 0; border-left: 0; }
   .flightline svg { width: clamp(5.5rem, 26vw, 8rem); }
   .sky { grid-template-columns: 1fr; }
+  .plate--portrait { justify-self: start; width: min(100%, 17rem); }
   .sky--home { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; align-items: start; padding-top: 8.75rem; }
   .stage { min-height: 19rem; }
   .phase { gap: 0 0.6rem; }
