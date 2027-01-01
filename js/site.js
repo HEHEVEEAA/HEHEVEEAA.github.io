@@ -1,7 +1,6 @@
 /* Vashishta Bolloju — site behaviour
    1. The jump: leaving a page, the stars go to warp and the next aircraft flies in from the distance.
-   2. The fleet on the home page: six aircraft, smallest to largest, one after another.
-   3. The gallery and the photo viewer. */
+   2. The gallery and the photo viewer. */
 (function () {
   var root = document.documentElement;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -94,54 +93,11 @@
   var here = document.querySelector('.rail a[aria-current="page"]');
   if (here) {
     var strip = here.closest('ol');
-    strip.scrollLeft = here.offsetLeft - strip.offsetLeft - 24;
+    var spot = here.getBoundingClientRect(), view = strip.getBoundingClientRect();
+    if (spot.right > view.right) strip.scrollLeft += spot.left - view.left - 24;
   }
 
-  /* ---------- 2. The fleet ---------- */
-
-  var fleet = document.querySelector('.fleet');
-  if (fleet) {
-    var crafts = Array.prototype.slice.call(fleet.querySelectorAll('.fleet__craft'));
-    var stops = Array.prototype.slice.call(document.querySelectorAll('.rail a'));
-    var roName = document.getElementById('ro-name');
-    var roPay = document.getElementById('ro-payload');
-    var roRange = document.getElementById('ro-range');
-    var at = -1, timer = null, held = false;
-
-    var show = function (i) {
-      if (i === at) return;
-      crafts.forEach(function (el, k) {
-        el.classList.toggle('is-on', k === i);
-        el.classList.toggle('is-past', k < i);
-      });
-      stops.forEach(function (el, k) { el.classList.toggle('is-on', k === i); });
-      var d = crafts[i].dataset;
-      roName.textContent = d.name;
-      roPay.textContent = d.payload;
-      roPay.parentNode.hidden = !d.payload;
-      roRange.textContent = d.range;
-      if (at >= 0 && window.Space) window.Space.pulse();
-      at = i;
-    };
-
-    var tick = function () { if (!held) show((at + 1) % crafts.length); };
-    show(0);
-    if (!reduce) timer = window.setInterval(tick, 3200);
-
-    stops.forEach(function (el, k) {
-      var hold = function () { held = true; show(k); };
-      var release = function () { held = false; };
-      el.addEventListener('pointerenter', hold);
-      el.addEventListener('focus', hold);
-      el.addEventListener('pointerleave', release);
-      el.addEventListener('blur', release);
-    });
-    fleet.addEventListener('pointerenter', function () { held = true; });
-    fleet.addEventListener('pointerleave', function () { held = false; });
-    document.addEventListener('visibilitychange', function () { held = document.hidden; });
-  }
-
-  /* ---------- 3. Gallery and viewer ---------- */
+  /* ---------- 2. Gallery and viewer ---------- */
 
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); }
 
