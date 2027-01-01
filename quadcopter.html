@@ -1,0 +1,110 @@
+<!doctype html>
+<!-- Built by build/build.ps1. Change the words there and run it again; edits made here are overwritten. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#04051a">
+  <title>Quadcopter | Vashishta Bolloju</title>
+  <meta name="description" content="Quadcopter: Heavy-lift, 20 kg payload. Specification, pictures and Vashishta Bolloju&rsquo;s work on it.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>try{var j=+sessionStorage.getItem('jump');sessionStorage.removeItem('jump');if(j&&Date.now()-j<5000&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('arriving')}catch(e){}</script>
+</head>
+<body>
+  <canvas class="space" id="space" aria-hidden="true"></canvas>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="page" id="page">
+
+    <header class="bar">
+      <a class="bar__name" href="index.html">Vashishta Bolloju</a>
+      <nav class="rail" aria-label="Aircraft, smallest to largest">
+        <ol>
+          <li><a href="ten-inch.html"><span class="rail__dot" style="--i:1"></span>10 inch</a></li>
+          <li><a href="thirteen-inch.html"><span class="rail__dot" style="--i:2"></span>13 inch</a></li>
+          <li><a href="quadcopter.html" aria-current="page"><span class="rail__dot" style="--i:3"></span>Quadcopter</a></li>
+          <li><a href="hexacopter.html"><span class="rail__dot" style="--i:4"></span>Hexacopter</a></li>
+          <li><a href="octacopter.html"><span class="rail__dot" style="--i:5"></span>Octacopter</a></li>
+          <li><a href="vtol.html"><span class="rail__dot" style="--i:6"></span>Fixed-wing VTOL</a></li>
+        </ol>
+      </nav>
+      <nav class="bar__links" aria-label="Site">
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section class="hero" style="--curve:300vw;--sag:8.58vw">
+        <div>
+          <p class="hero__step">Stage 3 of 6</p>
+          <h1 style="--len:10">Quadcopter</h1>
+          <p class="hero__kind">Heavy-lift, 20 kg payload</p>
+          <p class="hero__lede">The step from tactical FPVs to logistics. Twenty kilograms, carried ten kilometres.</p>
+        </div>
+        <figure class="craft" style="--size:82">
+          <img src="craft/quad.png" alt="Heavy-lift quadcopter with its propellers folded, seen from the front" width="879" height="464">
+        </figure>
+        <dl class="dials">
+          <div><dt>Payload</dt><dd><span class="dial__n">20</span><span class="dial__u">kg</span><span class="dial__bar" style="--v:0.4"></span></dd></div>
+          <div><dt>Range, one way</dt><dd><span class="dial__n">10</span><span class="dial__u">km</span><span class="dial__bar" style="--v:0.4"></span></dd></div>
+          <div><dt>Endurance</dt><dd><span class="dial__n">35&ndash;45</span><span class="dial__u">min</span><span class="dial__bar" style="--v:0.75"></span></dd></div>
+          <div><dt>Take-off weight</dt><dd><span class="dial__n">45</span><span class="dial__u">kg</span><span class="dial__bar" style="--v:0.45"></span></dd></div>
+        </dl>
+        <div class="limb" aria-hidden="true"></div>
+      </section>
+
+      <div class="below">
+      <section class="band">
+        <h2>Proved where it is cold, high and hot</h2>
+        <div class="deeds">
+          <div><h3>40 minutes at altitude<small>Nyoma and Leh</small></h3><p>I validated 40-minute endurance on heavy quadcopters and FPVs at Nyoma and Leh.</p></div>
+          <div><h3>80+ field evaluations<small>&minus;30 &deg;C to +48 &deg;C</small></h3><p>I have run more than 80 field evaluations for GeM tenders, from &minus;30 &deg;C to +48 &deg;C.</p></div>
+          <div><h3>Built from scratch</h3><p>I built the company&rsquo;s UAV line from scratch: heavy-lift quadcopters and hexacopters for surveillance and logistics drops.</p></div>
+        </div>
+      </section>
+      <section class="band">
+        <div class="band__head"><h2>Specification</h2><p class="album__count">Bars above compare each figure with the largest aircraft on this site.</p></div>
+        <div class="specs">
+          <section><h3>Airframe</h3><dl><div><dt>Configuration</dt><dd>Quadcopter</dd></div><div><dt>Motors</dt><dd>4, 80 KV</dd></div><div><dt>Propellers</dt><dd>4, 43 inch</dd></div></dl></section>
+          <section><h3>Performance</h3><dl><div><dt>Top speed</dt><dd>60 km/h</dd></div><div><dt>Cruise</dt><dd>50 km/h</dd></div><div><dt>Circuit of action</dt><dd>20 km</dd></div><div><dt>Operating altitude</dt><dd>Up to 600 m</dd></div><div><dt>Ceiling</dt><dd>1,700 m</dd></div><div><dt>Temperature</dt><dd>&minus;20 &deg;C to 65 &deg;C</dd></div></dl></section>
+          <section><h3>Power</h3><dl><div><dt>Battery</dt><dd>Li-ion, solid state</dd></div><div><dt>Pack</dt><dd>14S2P</dd></div><div><dt>Capacity</dt><dd>80 Ah</dd></div></dl></section>
+          <section><h3>Navigation and control</h3><dl><div><dt>Navigation</dt><dd>RTK-enabled GNSS</dd></div><div><dt>Flight control</dt><dd>H7-based autopilot</dd></div><div><dt>IMU</dt><dd>Dual 6-axis</dd></div></dl></section>
+          <section><h3>Link</h3><dl><div><dt>C2 frequency</dt><dd>0.6 MHz&ndash;3 GHz</dd></div><div><dt>Frequency management</dt><dd>Adaptive frequency hopping</dd></div></dl></section>
+          <section><h3>Camera</h3><dl><div><dt>Imaging</dt><dd>Integrated gimbal camera</dd></div><div><dt>Stabilisation</dt><dd>3-axis</dd></div></dl></section>
+        </div>
+      </section>
+
+      <section class="band band--pics">
+        <h2>In pictures</h2>
+        <div class="shots">
+          <button class="shot" type="button" style="flex:1.773 1 24.8rem;aspect-ratio:1280/722" data-full="photos/quadcopter/payload-release.jpg" aria-label="Open photo: Quadcopter in flight under a hazy sun"><img src="photos/quadcopter/payload-release.jpg" alt="Quadcopter in flight under a hazy sun" loading="lazy" width="1280" height="722"></button>
+          <button class="shot" type="button" style="flex:1.333 1 18.7rem;aspect-ratio:1280/960" data-full="photos/quadcopter/on-sand-01.jpg" aria-label="Open photo: Quadcopter on sand with its propellers folded"><img src="photos/quadcopter/on-sand-01.jpg" alt="Quadcopter on sand with its propellers folded" loading="lazy" width="1280" height="960"></button>
+        </div>
+        <a class="more" href="gallery.html#quadcopter">All Quadcopter pictures in the gallery</a>
+      </section>
+
+      <a class="onward" href="hexacopter.html">
+        <span><span class="onward__label">Next, one size up</span><span class="onward__to">Hexacopter</span></span>
+        <img src="craft/hexa.png" alt="" loading="lazy" width="981" height="373">
+      </a>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <p><strong>Vashishta Bolloju</strong></p>
+      <p>Ahmedabad, India</p>
+      <ul>
+        <li><a href="mailto:vashishtabolloju@gmail.com">vashishtabolloju@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/vashishta-bolloju-3ab123356" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="cv/Vashishta_Bolloju_CV.pdf" download>CV</a></li>
+      </ul>
+    </footer>
+
+  </div>
+  <script src="js/space.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

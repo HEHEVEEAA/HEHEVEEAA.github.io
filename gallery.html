@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- Built by build/build.ps1. Change the words there and run it again; edits made here are overwritten. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#04051a">
+  <title>Gallery | Vashishta Bolloju</title>
+  <meta name="description" content="Photos and video of the aircraft Vashishta Bolloju has built and flown, sorted by aircraft.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script>try{var j=+sessionStorage.getItem('jump');sessionStorage.removeItem('jump');if(j&&Date.now()-j<5000&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('arriving')}catch(e){}</script>
+</head>
+<body>
+  <canvas class="space" id="space" aria-hidden="true"></canvas>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="page" id="page">
+
+    <header class="bar">
+      <a class="bar__name" href="index.html">Vashishta Bolloju</a>
+      <nav class="rail" aria-label="Aircraft, smallest to largest">
+        <ol>
+          <li><a href="ten-inch.html"><span class="rail__dot" style="--i:1"></span>10 inch</a></li>
+          <li><a href="thirteen-inch.html"><span class="rail__dot" style="--i:2"></span>13 inch</a></li>
+          <li><a href="quadcopter.html"><span class="rail__dot" style="--i:3"></span>Quadcopter</a></li>
+          <li><a href="hexacopter.html"><span class="rail__dot" style="--i:4"></span>Hexacopter</a></li>
+          <li><a href="octacopter.html"><span class="rail__dot" style="--i:5"></span>Octacopter</a></li>
+          <li><a href="vtol.html"><span class="rail__dot" style="--i:6"></span>Fixed-wing VTOL</a></li>
+        </ol>
+      </nav>
+      <nav class="bar__links" aria-label="Site">
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section class="hero hero--short hero--solo" style="--curve:260vw;--sag:10vw">
+        <div>
+          <h1 style="--len:7">Gallery</h1>
+          <p class="hero__lede">Every picture and video, sorted by aircraft, smallest first.</p>
+          <nav class="chips" id="chips" aria-label="Jump to an aircraft"></nav>
+        </div>
+        <div class="limb" aria-hidden="true"></div>
+      </section>
+
+      <div class="below">
+        <div id="albums"></div>
+        <noscript><p class="band band--last">Turn on JavaScript to see the gallery.</p></noscript>
+        <a class="onward" href="about.html">
+          <span><span class="onward__label">Next, the person behind them</span><span class="onward__to">About</span></span>
+        </a>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <p><strong>Vashishta Bolloju</strong></p>
+      <p>Ahmedabad, India</p>
+      <ul>
+        <li><a href="mailto:vashishtabolloju@gmail.com">vashishtabolloju@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/vashishta-bolloju-3ab123356" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="cv/Vashishta_Bolloju_CV.pdf" download>CV</a></li>
+      </ul>
+    </footer>
+
+  </div>
+  <script src="js/photos.js"></script>
+  <script src="js/space.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

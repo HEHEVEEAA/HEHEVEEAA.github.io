@@ -1,131 +1,123 @@
 <!doctype html>
+<!-- Built by build/build.ps1. Change the words there and run it again; edits made here are overwritten. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11378a">
+  <meta name="theme-color" content="#04051a">
   <title>Vashishta Bolloju, UAV engineer and test pilot</title>
-  <meta name="description" content="Vashishta Bolloju builds, integrates and flight-tests tactical drones. Team Lead, UAV R&amp;D at Abhyuday Bharat, Ahmedabad.">
+  <meta name="description" content="Vashishta Bolloju builds, integrates and flight-tests unmanned aircraft, from 10 inch FPVs to a 100 kg lifter and a fixed-wing VTOL.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
-  <script>try{if(sessionStorage.getItem('airlift')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('arriving');setTimeout(function(){document.documentElement.classList.remove('arriving')},4000)}}catch(e){}</script>
+  <script>try{var j=+sessionStorage.getItem('jump');sessionStorage.removeItem('jump');if(j&&Date.now()-j<5000&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('arriving')}catch(e){}</script>
 </head>
 <body>
+  <canvas class="space" id="space" aria-hidden="true"></canvas>
   <a class="skip" href="#content">Skip to content</a>
-  <div class="payload" id="payload">
-    <canvas class="bay" id="bay" aria-hidden="true"></canvas>
+  <div class="page" id="page">
 
-    <header class="topbar">
-      <a class="topbar__name" href="index.html" aria-current="page">Vashishta Bolloju</a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="work.html">Work</a></li>
-          <li><a href="aircraft.html">Aircraft</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="about.html">About</a></li>
-        </ul>
+    <header class="bar">
+      <a class="bar__name" href="index.html" aria-current="page">Vashishta Bolloju</a>
+      <nav class="rail" aria-label="Aircraft, smallest to largest">
+        <ol>
+          <li><a href="ten-inch.html"><span class="rail__dot" style="--i:1"></span>10 inch</a></li>
+          <li><a href="thirteen-inch.html"><span class="rail__dot" style="--i:2"></span>13 inch</a></li>
+          <li><a href="quadcopter.html"><span class="rail__dot" style="--i:3"></span>Quadcopter</a></li>
+          <li><a href="hexacopter.html"><span class="rail__dot" style="--i:4"></span>Hexacopter</a></li>
+          <li><a href="octacopter.html"><span class="rail__dot" style="--i:5"></span>Octacopter</a></li>
+          <li><a href="vtol.html"><span class="rail__dot" style="--i:6"></span>Fixed-wing VTOL</a></li>
+        </ol>
+      </nav>
+      <nav class="bar__links" aria-label="Site">
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
       </nav>
     </header>
 
-    <section class="sky sky--home">
-      <div>
-        <h1>Vashishta Bolloju</h1>
-        <p class="sky__lede">I build, integrate and flight-test tactical drones for the Indian Army.</p>
-        <div class="actions">
-          <a class="btn btn--solid" href="aircraft.html">See the aircraft</a>
-          <a class="btn btn--line" href="cv/Vashishta_Bolloju_CV.pdf" download>Download CV</a>
+    <main id="content">
+      <section class="hero hero--home" style="--curve:260vw;--sag:10vw">
+        <div>
+          <h1 style="--len:9">Vashishta Bolloju</h1>
+          <p class="hero__lede">I build, integrate and flight-test unmanned aircraft. This site follows them up in size: from a 10 inch FPV carrying 1 kg to a 100 kg lifter and a fixed-wing VTOL with 25 km of range.</p>
+          <div class="actions">
+            <a class="btn btn--solid" href="ten-inch.html">Start with the 10 inch</a>
+            <a class="btn btn--line" href="cv/Vashishta_Bolloju_CV.pdf" download>Download CV</a>
+          </div>
         </div>
+        <div class="fleet">
+          <a class="fleet__craft" href="ten-inch.html" style="--s:0.46" data-name="10 inch" data-payload="1 kg" data-range="5 km"><img src="craft/ten.png" alt="10 inch" width="697" height="481"></a>
+          <a class="fleet__craft" href="thirteen-inch.html" style="--s:0.55" data-name="13 inch" data-payload="3 kg" data-range="7.5 km"><img src="craft/thirteen.png" alt="13 inch" width="827" height="537"></a>
+          <a class="fleet__craft" href="quadcopter.html" style="--s:0.7" data-name="Quadcopter" data-payload="20 kg" data-range="10 km"><img src="craft/quad.png" alt="Quadcopter" width="879" height="464"></a>
+          <a class="fleet__craft" href="hexacopter.html" style="--s:0.82" data-name="Hexacopter" data-payload="8 kg" data-range="15 km"><img src="craft/hexa.png" alt="Hexacopter" width="981" height="373"></a>
+          <a class="fleet__craft" href="octacopter.html" style="--s:0.9" data-name="Octacopter" data-payload="50 kg" data-range="5 km"><img src="craft/octa.png" alt="Octacopter" width="731" height="286"></a>
+          <a class="fleet__craft" href="vtol.html" style="--s:1" data-name="Fixed-wing VTOL" data-payload="" data-range="25 km"><img src="craft/vtol.png" alt="Fixed-wing VTOL" width="945" height="282"></a>
+        </div>
+        <p class="readout" aria-hidden="true">
+          <span class="readout__name" id="ro-name">10 inch</span>
+          <span class="readout__fig">Payload<strong id="ro-payload">1 kg</strong></span>
+          <span class="readout__fig">Range<strong id="ro-range">5 km</strong></span>
+        </p>
+        <div class="limb" aria-hidden="true"></div>
+      </section>
+
+      <div class="below">
+      <section class="band" id="climb">
+        <h2>From 1 kg to 100 kg, from 1 km to 25 km</h2>
+        <p class="band__note">Six aircraft, smallest first. Each page is one step up from the last.</p>
+        <ol class="climb">
+          <li><a href="ten-inch.html"><span class="climb__n">1</span><span class="climb__pic"><img src="craft/ten.png" alt="" loading="lazy" style="--s:0.46" width="697" height="481"></span><span class="climb__name">10 inch<span class="climb__what">FPV-class quadcopter. The one built in volume</span></span><span class="climb__figs"><span><strong>1 kg</strong>payload</span><span><strong>5 km</strong>range</span></span></a></li>
+          <li><a href="thirteen-inch.html"><span class="climb__n">2</span><span class="climb__pic"><img src="craft/thirteen.png" alt="" loading="lazy" style="--s:0.55" width="827" height="537"></span><span class="climb__name">13 inch<span class="climb__what">FPV-class quadcopter. The one flown under jamming</span></span><span class="climb__figs"><span><strong>3 kg</strong>payload</span><span><strong>7.5 km</strong>range</span></span></a></li>
+          <li><a href="quadcopter.html"><span class="climb__n">3</span><span class="climb__pic"><img src="craft/quad.png" alt="" loading="lazy" style="--s:0.7" width="879" height="464"></span><span class="climb__name">Quadcopter<span class="climb__what">Heavy-lift, 20 kg payload. The one proved in the cold</span></span><span class="climb__figs"><span><strong>20 kg</strong>payload</span><span><strong>10 km</strong>range</span></span></a></li>
+          <li><a href="hexacopter.html"><span class="climb__n">4</span><span class="climb__pic"><img src="craft/hexa.png" alt="" loading="lazy" style="--s:0.82" width="981" height="373"></span><span class="climb__name">Hexacopter<span class="climb__what">Long endurance, 8 kg payload. The one that drops at 5,000 m</span></span><span class="climb__figs"><span><strong>8 kg</strong>payload</span><span><strong>15 km</strong>range</span></span></a></li>
+          <li><a href="octacopter.html"><span class="climb__n">5</span><span class="climb__pic"><img src="craft/octa.png" alt="" loading="lazy" style="--s:0.9" width="731" height="286"></span><span class="climb__name">Octacopter<span class="climb__what">Coaxial, 100 kg take-off weight. The heavy end</span></span><span class="climb__figs"><span><strong>50 kg</strong>payload</span><span><strong>5 km</strong>range</span></span></a></li>
+          <li><a href="vtol.html"><span class="climb__n">6</span><span class="climb__pic"><img src="craft/vtol.png" alt="" loading="lazy" style="--s:1" width="945" height="282"></span><span class="climb__name">Fixed-wing VTOL<span class="climb__what">25 km range. The one that goes the distance</span></span><span class="climb__figs"><span><strong>25 km</strong>range</span></span></a></li>
+        </ol>
+      </section>
+
+      <section class="band">
+        <h2>Two years of building them and proving them</h2>
+        <div class="split">
+          <div class="prose">
+            <p class="lead">I lead UAV R&amp;D at Abhyuday Bharat in Ahmedabad. My team builds multirotor and FPV aircraft on Indian-made flight controllers, motors and datalinks, and I take them to the field myself.</p>
+            <p>I am an aeronautical engineer and the primary test pilot for our GNSS-denied and RF-jamming trials at Mahajan and Pokhran. Between trials I work on DGCA type certification, GeM tender evaluation and technical costing, alongside the Army&rsquo;s EME and Signals units.</p>
+            <div class="actions">
+              <a class="btn btn--line" href="about.html">Read the full account</a>
+              <a class="btn btn--line" href="gallery.html">Open the gallery</a>
+            </div>
+          </div>
+          <button class="shot" type="button" data-full="photos/quad-100kg/over-the-hills.jpg" aria-label="Open photo: Coaxial octacopter hovering above hills"><img src="photos/quad-100kg/over-the-hills.jpg" alt="Coaxial octacopter hovering above hills" loading="lazy" width="1600" height="900"></button>
+        </div>
+        <dl class="tally">
+          <div><dt>200+</dt><dd>aircraft supplied to Indian Army units, in four FPV sizes and heavy-lift multirotors.</dd></div>
+          <div><dt>80+</dt><dd>field evaluations for GeM tenders, from &minus;30 &deg;C to +48 &deg;C.</dd></div>
+          <div><dt>5,000 m</dt><dd>above sea level at Menchuka, where the hexacopter made its payload drops.</dd></div>
+          <div><dt>40 min</dt><dd>endurance validated on heavy quadcopters and FPVs at Nyoma and Leh.</dd></div>
+          <div><dt>100</dt><dd>aircraft delivered in 20 days, with a team of six.</dd></div>
+          <div><dt>4th</dt><dd>in India at the SAE Drone Development Challenge 2022, with first prize for technical presentation.</dd></div>
+        </dl>
+      </section>
+
+      <a class="onward" href="ten-inch.html">
+        <span><span class="onward__label">Begin at the small end</span><span class="onward__to">10 inch</span></span>
+        <img src="craft/ten.png" alt="" loading="lazy" width="697" height="481">
+      </a>
       </div>
-      <div class="stage" id="stage"></div>
-      <ol class="phase" aria-hidden="true">
-        <li data-step="assemble" data-note="Frame, motors, propellers"><span class="phase__name">Assemble</span><span class="phase__note">Frame, motors, propellers</span></li>
-        <li data-step="integrate" data-note="Wiring, motor test, arming"><span class="phase__name">Integrate</span><span class="phase__note">Wiring, motor test, arming</span></li>
-        <li data-step="fly" data-note="Take-off, circuit, landing"><span class="phase__name">Fly</span><span class="phase__note">Take-off, circuit, landing</span></li>
-        <li data-step="disassemble" data-note="Strip down and inspect"><span class="phase__name">Disassemble</span><span class="phase__note">Strip down and inspect</span></li>
-      </ol>
-    </section>
-
-    <main class="sheet" id="content">
-
-      <section class="block">
-        <h2>Profile</h2>
-        <div class="block__body">
-          <p class="lead">I lead UAV R&amp;D at Abhyuday Bharat in Ahmedabad. My team builds multirotor and FPV aircraft on Indian-made flight controllers, motors and datalinks, and I take them to the field myself.</p>
-          <p>I am an aeronautical engineer and the primary test pilot for our GNSS-denied and RF-jamming trials at Mahajan and Pokhran. Between trials I work on DGCA type certification, GeM tender evaluation and technical costing, alongside the Army's EME and Signals units.</p>
-          <figure class="plate plate--wide">
-            <img src="photos/quad-100kg/over-the-hills.jpg" alt="A coaxial quadcopter hovering above scrub-covered hills and dry grass." loading="lazy">
-            <figcaption>The 100 kg coaxial quad, holding a hover above the scrub.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="block">
-        <div>
-          <h2>Tested envelope</h2>
-          <p class="block__note">May 2024 to today</p>
-        </div>
-        <div class="block__body">
-          <dl class="spec">
-            <div><dt>Aircraft supplied</dt><dd><strong>200+</strong> to Indian Army units</dd></div>
-            <div><dt>Field trials</dt><dd><strong>80+</strong> evaluations for GeM tenders</dd></div>
-            <div><dt>Temperature</dt><dd><strong>&minus;30 &deg;C to +48 &deg;C</strong></dd></div>
-            <div><dt>Altitude</dt><dd><strong>5,000 m</strong> above sea level, at Menchuka</dd></div>
-            <div><dt>Endurance</dt><dd><strong>40 minutes</strong>, heavy quadcopters at Nyoma and Leh</dd></div>
-            <div><dt>Fastest order</dt><dd><strong>100 UAVs in 20 days</strong>, with a team of 6</dd></div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="block block--wide">
-        <div>
-          <h2>Flight line</h2>
-          <p class="block__note">Pick an aircraft. It carries you to its page.</p>
-        </div>
-        <div class="block__body">
-          <ul class="flightline">
-            <li><a href="work.html" data-diagram="hexa">
-              <span class="flightline__to">Work</span>
-              <span class="flightline__craft">Heavy-lift hexacopter</span>
-              <span class="flightline__what">Field trials, certification and the team.</span>
-            </a></li>
-            <li><a href="aircraft.html" data-diagram="x8">
-              <span class="flightline__to">Aircraft</span>
-              <span class="flightline__craft">100 kg coaxial quad</span>
-              <span class="flightline__what">Photos and video from the range.</span>
-            </a></li>
-            <li><a href="projects.html" data-diagram="fpv">
-              <span class="flightline__to">Projects</span>
-              <span class="flightline__craft">FPV</span>
-              <span class="flightline__what">A patent, two competitions and design studies.</span>
-            </a></li>
-            <li><a href="about.html" data-diagram="quad">
-              <span class="flightline__to">About</span>
-              <span class="flightline__craft">Surveillance quad</span>
-              <span class="flightline__what">Skills, education and how to reach me.</span>
-            </a></li>
-          </ul>
-        </div>
-      </section>
-
     </main>
 
-    <footer class="ground">
-      <dl class="titleblock">
-        <div><dt>Drawn by</dt><dd><strong>Vashishta Bolloju</strong><br>Ahmedabad, India</dd></div>
-        <div><dt>Email</dt><dd><a href="mailto:vashishtabolloju@gmail.com">vashishtabolloju@gmail.com</a></dd></div>
-        <div><dt>Links</dt><dd><ul>
-          <li><a href="https://www.linkedin.com/in/vashishta-bolloju-3ab123356" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="cv/Vashishta_Bolloju_CV.pdf" download>CV</a></li>
-        </ul></dd></div>
-        <div><dt>Sheet</dt><dd>1 of 5, Home</dd></div>
-      </dl>
-      <p class="ground__note">&copy; 2027 Vashishta Bolloju</p>
+    <footer class="foot">
+      <p><strong>Vashishta Bolloju</strong></p>
+      <p>Ahmedabad, India</p>
+      <ul>
+        <li><a href="mailto:vashishtabolloju@gmail.com">vashishtabolloju@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/vashishta-bolloju-3ab123356" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="cv/Vashishta_Bolloju_CV.pdf" download>CV</a></li>
+      </ul>
     </footer>
 
   </div>
-  <script src="js/bay.js"></script>
+  <script src="js/space.js"></script>
   <script src="js/site.js"></script>
 </body>
 </html>
