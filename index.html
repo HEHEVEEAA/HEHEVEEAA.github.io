@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#04051a">
   <title>Vashishta Bolloju, UAV engineer and test pilot</title>
-  <meta name="description" content="Vashishta Bolloju builds, integrates and flight-tests unmanned aircraft, from 10 inch FPVs to a 100 kg lifter and a fixed-wing VTOL.">
+  <meta name="description" content="Vashishta Bolloju is an aeronautical engineer and test pilot in Ahmedabad: projects, achievements, experience and the aircraft he has worked on.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
@@ -20,19 +20,12 @@
 
     <header class="bar">
       <a class="bar__name" href="index.html" aria-current="page">Vashishta Bolloju</a>
-      <nav class="rail" aria-label="Aircraft, smallest to largest">
-        <ol>
-          <li><a href="ten-inch.html"><span class="rail__dot" style="--i:1"></span>10 inch</a></li>
-          <li><a href="thirteen-inch.html"><span class="rail__dot" style="--i:2"></span>13 inch</a></li>
-          <li><a href="quadcopter.html"><span class="rail__dot" style="--i:3"></span>Quadcopter</a></li>
-          <li><a href="hexacopter.html"><span class="rail__dot" style="--i:4"></span>Hexacopter</a></li>
-          <li><a href="octacopter.html"><span class="rail__dot" style="--i:5"></span>Octacopter</a></li>
-          <li><a href="vtol.html"><span class="rail__dot" style="--i:6"></span>Fixed-wing VTOL</a></li>
-        </ol>
-      </nav>
       <nav class="bar__links" aria-label="Site">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#aircraft">Aircraft</a>
         <a href="gallery.html">Gallery</a>
-        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
       </nav>
     </header>
 
@@ -40,69 +33,144 @@
       <section class="hero hero--home" style="--curve:260vw;--sag:10vw">
         <div>
           <h1 style="--len:9">Vashishta Bolloju</h1>
-          <p class="hero__lede">I build, integrate and flight-test unmanned aircraft. This site follows them up in size: from a 10 inch FPV carrying 1 kg to a 100 kg lifter and a fixed-wing VTOL with 25 km of range.</p>
+          <p class="hero__kind">UAV engineer and test pilot</p>
+          <p class="hero__lede">I am an aeronautical engineer based in Ahmedabad. I lead a small UAV R&amp;D team, and I design, integrate and flight-test the aircraft we build.</p>
           <div class="actions">
-            <a class="btn btn--solid" href="ten-inch.html">Start with the 10 inch</a>
+            <a class="btn btn--solid" href="#contact">Get in touch</a>
             <a class="btn btn--line" href="cv/Vashishta_Bolloju_CV.pdf" download>Download CV</a>
           </div>
         </div>
-        <div class="fleet">
-          <a class="fleet__craft" href="ten-inch.html" style="--s:0.46" data-name="10 inch" data-payload="1 kg" data-range="5 km"><img src="craft/ten.png" alt="10 inch" width="697" height="481"></a>
-          <a class="fleet__craft" href="thirteen-inch.html" style="--s:0.55" data-name="13 inch" data-payload="3 kg" data-range="7.5 km"><img src="craft/thirteen.png" alt="13 inch" width="827" height="537"></a>
-          <a class="fleet__craft" href="quadcopter.html" style="--s:0.7" data-name="Quadcopter" data-payload="20 kg" data-range="10 km"><img src="craft/quad.png" alt="Quadcopter" width="879" height="464"></a>
-          <a class="fleet__craft" href="hexacopter.html" style="--s:0.82" data-name="Hexacopter" data-payload="8 kg" data-range="15 km"><img src="craft/hexa.png" alt="Hexacopter" width="981" height="373"></a>
-          <a class="fleet__craft" href="octacopter.html" style="--s:0.9" data-name="Octacopter" data-payload="50 kg" data-range="5 km"><img src="craft/octa.png" alt="Octacopter" width="731" height="286"></a>
-          <a class="fleet__craft" href="vtol.html" style="--s:1" data-name="Fixed-wing VTOL" data-payload="" data-range="25 km"><img src="craft/vtol.png" alt="Fixed-wing VTOL" width="945" height="282"></a>
-        </div>
-        <p class="readout" aria-hidden="true">
-          <span class="readout__name" id="ro-name">10 inch</span>
-          <span class="readout__fig">Payload<strong id="ro-payload">1 kg</strong></span>
-          <span class="readout__fig">Range<strong id="ro-range">5 km</strong></span>
-        </p>
+        <figure class="portrait">
+          <img src="photos/me/portrait.jpg" alt="Vashishta Bolloju, seated at a desk in a grey suit and black tie, with an aircraft pin on his lapel." width="1094" height="1280">
+        </figure>
         <div class="limb" aria-hidden="true"></div>
       </section>
 
       <div class="below">
-      <section class="band" id="climb">
-        <h2>From 1 kg to 100 kg, from 1 km to 25 km</h2>
-        <p class="band__note">Six aircraft, smallest first. Each page is one step up from the last.</p>
-        <ol class="climb">
-          <li><a href="ten-inch.html"><span class="climb__n">1</span><span class="climb__pic"><img src="craft/ten.png" alt="" loading="lazy" style="--s:0.46" width="697" height="481"></span><span class="climb__name">10 inch<span class="climb__what">FPV-class quadcopter. The one built in volume</span></span><span class="climb__figs"><span><strong>1 kg</strong>payload</span><span><strong>5 km</strong>range</span></span></a></li>
-          <li><a href="thirteen-inch.html"><span class="climb__n">2</span><span class="climb__pic"><img src="craft/thirteen.png" alt="" loading="lazy" style="--s:0.55" width="827" height="537"></span><span class="climb__name">13 inch<span class="climb__what">FPV-class quadcopter. The one flown under jamming</span></span><span class="climb__figs"><span><strong>3 kg</strong>payload</span><span><strong>7.5 km</strong>range</span></span></a></li>
-          <li><a href="quadcopter.html"><span class="climb__n">3</span><span class="climb__pic"><img src="craft/quad.png" alt="" loading="lazy" style="--s:0.7" width="879" height="464"></span><span class="climb__name">Quadcopter<span class="climb__what">Heavy-lift, 20 kg payload. The one proved in the cold</span></span><span class="climb__figs"><span><strong>20 kg</strong>payload</span><span><strong>10 km</strong>range</span></span></a></li>
-          <li><a href="hexacopter.html"><span class="climb__n">4</span><span class="climb__pic"><img src="craft/hexa.png" alt="" loading="lazy" style="--s:0.82" width="981" height="373"></span><span class="climb__name">Hexacopter<span class="climb__what">Long endurance, 8 kg payload. The one that drops at 5,000 m</span></span><span class="climb__figs"><span><strong>8 kg</strong>payload</span><span><strong>15 km</strong>range</span></span></a></li>
-          <li><a href="octacopter.html"><span class="climb__n">5</span><span class="climb__pic"><img src="craft/octa.png" alt="" loading="lazy" style="--s:0.9" width="731" height="286"></span><span class="climb__name">Octacopter<span class="climb__what">Coaxial, 100 kg take-off weight. The heavy end</span></span><span class="climb__figs"><span><strong>50 kg</strong>payload</span><span><strong>5 km</strong>range</span></span></a></li>
-          <li><a href="vtol.html"><span class="climb__n">6</span><span class="climb__pic"><img src="craft/vtol.png" alt="" loading="lazy" style="--s:1" width="945" height="282"></span><span class="climb__name">Fixed-wing VTOL<span class="climb__what">25 km range. The one that goes the distance</span></span><span class="climb__figs"><span><strong>25 km</strong>range</span></span></a></li>
+      <section class="band" id="about">
+        <h2>About me</h2>
+        <div class="split split--top">
+          <div class="prose">
+            <p class="lead">I graduated in aeronautical engineering in 2024. As a student I designed and built fixed-wing aircraft for the SAE Drone Development Challenge, interned on hybrid VTOL design and co-invented a hybrid UAV that is now a published patent.</p>
+            <p>Since May 2024 I have led UAV R&amp;D at Abhyuday Bharat Projects. My team of six builds FPV and heavy-lift multirotor aircraft on Indian-made flight controllers, motors and datalinks. I do the integration and tuning, and I fly the test flights myself, including manual flying in GNSS-denied and RF-jamming trials.</p>
+            <p>Alongside the flying I work on DGCA type certification, GeM tender evaluations and technical costing, and with the Army units who use the aircraft.</p>
+          </div>
+          <dl class="facts">
+            <div><dt>Now</dt><dd>Team Lead, R&amp;D UAV, Abhyuday Bharat Projects</dd></div>
+            <div><dt>Based in</dt><dd>Ahmedabad, India</dd></div>
+            <div><dt>Degree</dt><dd>B.Tech, Aeronautical Engineering, 2024</dd></div>
+            <div><dt>Flying</dt><dd>Primary test pilot for jamming and GNSS-denied trials</dd></div>
+            <div><dt>Languages</dt><dd>English, Telugu, Hindi and Gujarati</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="band" id="projects">
+        <h2>Projects</h2>
+        <ol class="log">
+          <li><span class="log__when">2024 to now</span><div><h3>Heavy-lift multirotors</h3><p>A quadcopter that carries 20 kg, a hexacopter that flies for an hour and a coaxial octacopter with a 100 kg take-off weight. I handle system integration, tuning and flight testing, including trials at high altitude.</p></div></li>
+          <li><span class="log__when">2024 to now</span><div><h3>FPV aircraft in four sizes</h3><p>5, 7, 10 and 13 inch FPVs built on Indian-made flight controllers, motors and radio links. Each frame size gets its own PID and EKF tuning before it leaves the bench.</p></div></li>
+          <li><span class="log__when">2024</span><div><h3>Fixed-wing aircraft for the SAE Drone Development Challenge</h3><p>Team captain. Led a team of 10 through the aerodynamic design and structural fabrication of an aircraft with a 2 m wingspan.</p></div></li>
+          <li><span class="log__when">2024</span><div><h3>Agriculture drone type certification</h3><p>Built the DGCA compliance matrix and technical files for an agriculture UAS, working from Drone Rules 2021.</p></div></li>
+          <li><span class="log__when">2023 to 2024</span><div><h3>Hybrid VTOL UAV</h3><p>Conceptual and structural design, validated with CAD/CAM and ANSYS, including a bio-inspired airframe variant.</p></div></li>
+          <li><span class="log__when">2023</span><div><h3>Survey-mapping quadcopter</h3><p>System architecture for Garud Survey: terrain following, a Sony Alpha mapping camera and lidar obstacle avoidance on ArduPilot.</p></div></li>
+        </ol>
+        <a class="more" href="#aircraft">See the aircraft from these projects</a>
+      </section>
+
+      <section class="band" id="achievements">
+        <h2>Achievements</h2>
+        <div class="deeds">
+          <div><h3>Patent published<small>Application No. 202331026010, 2023</small></h3><p>Co-inventor of a hybrid unmanned air vehicle powered by sun and wind, which combines solar panels and wind turbines to fly longer and cost less to run. Published by the Indian Patent Office.</p></div>
+          <div><h3>All India Rank 4<small>SAE Drone Development Challenge 2022</small></h3><p>Aerodynamic designer and fabricator of a fixed-wing UAV, with first prize for technical presentation.</p></div>
+        </div>
+        <dl class="tally">
+          <div><dt>200+</dt><dd>aircraft supplied to Indian Army units, in four FPV sizes and heavy-lift multirotors.</dd></div>
+          <div><dt>100</dt><dd>aircraft delivered in 20 days, with a team of six.</dd></div>
+          <div><dt>80+</dt><dd>field evaluations for GeM tenders, from &minus;30 &deg;C to +48 &deg;C.</dd></div>
+          <div><dt>5,000 m</dt><dd>above sea level at Menchuka, where the hexacopter made its payload drops.</dd></div>
+          <div><dt>40 min</dt><dd>endurance validated on heavy quadcopters and FPVs at Nyoma and Leh.</dd></div>
+          <div><dt>6</dt><dd>people in the team I lead, across assembly, payload integration and quality checks.</dd></div>
+        </dl>
+      </section>
+
+      <section class="band" id="experience">
+        <h2>Experience</h2>
+        <ol class="log">
+          <li><span class="log__when">May 2024 to now</span><div><h3>Abhyuday Bharat Projects</h3><p class="log__role">Team Lead, R&amp;D UAV, Ahmedabad</p><p>I set up the company&rsquo;s UAV line from scratch and lead the team that builds it: heavy-lift quadcopters and hexacopters for surveillance and logistics drops, and FPV aircraft in four sizes.</p></div></li>
+          <li><span class="log__when">Feb to May 2024</span><div><h3>Prym Aerospace</h3><p class="log__role">Technical documentation and certification support</p><p>Prepared DGCA type certification documents under Drone Rules 2021 and attended environmental and EMC testing at a NABL lab in Delhi.</p></div></li>
+          <li><span class="log__when">Aug to Dec 2023</span><div><h3>Garud Survey</h3><p class="log__role">UAS R&amp;D engineer, part-time</p><p>Led the system architecture of a survey-mapping quadcopter with terrain following, a Sony Alpha camera, lidar obstacle avoidance and an ArduPilot flight controller.</p></div></li>
+          <li><span class="log__when">May to Oct 2023</span><div><h3>Skylink Aero</h3><p class="log__role">UAV CAD design intern</p><p>Modelled hybrid VTOL configurations in CATIA V5 and SolidWorks, working on transition stability and structural weight.</p></div></li>
+          <li><span class="log__when">May to Jun 2023</span><div><h3>NIT Raipur</h3><p class="log__role">Technical instructor, short-term</p><p>Taught mechanical undergraduates CFD, XFLR5 aerodynamic analysis and RC flight dynamics.</p></div></li>
         </ol>
       </section>
 
       <section class="band">
-        <h2>Two years of building them and proving them</h2>
-        <div class="split">
-          <div class="prose">
-            <p class="lead">I lead UAV R&amp;D at Abhyuday Bharat in Ahmedabad. My team builds multirotor and FPV aircraft on Indian-made flight controllers, motors and datalinks, and I take them to the field myself.</p>
-            <p>I am an aeronautical engineer and the primary test pilot for our GNSS-denied and RF-jamming trials at Mahajan and Pokhran. Between trials I work on DGCA type certification, GeM tender evaluation and technical costing, alongside the Army&rsquo;s EME and Signals units.</p>
-            <div class="actions">
-              <a class="btn btn--line" href="about.html">Read the full account</a>
-              <a class="btn btn--line" href="gallery.html">Open the gallery</a>
-            </div>
-          </div>
-          <button class="shot" type="button" data-full="photos/quad-100kg/over-the-hills.jpg" aria-label="Open photo: Coaxial octacopter hovering above hills"><img src="photos/quad-100kg/over-the-hills.jpg" alt="Coaxial octacopter hovering above hills" loading="lazy" width="1600" height="900"></button>
+        <h2>What the current role covers</h2>
+        <div class="deeds">
+          <div><h3>Flight testing</h3><p>Primary pilot and test lead for jamming and GNSS-denied trials. I fly manually and keep the control link alive under active jamming.</p></div>
+          <div><h3>Field evaluations</h3><p>More than 80 field evaluations for GeM tenders, from &minus;30 &deg;C to +48 &deg;C.</p></div>
+          <div><h3>Type certification</h3><p>Supported DGCA type certification under Drone Rules 2021 with the certification body, and took aircraft through environmental and EMC testing at a NABL-accredited lab in Delhi.</p></div>
+          <div><h3>Indian-made parts</h3><p>Tested and validated Indian flight controllers, motors and radio links in new airframes for the company&rsquo;s Make in India offering.</p></div>
+          <div><h3>Tenders and users</h3><p>Worked directly with EME, Signals and Ordnance units on their requirements. Prepared technical costing for GeM bids and handled OEM certification paperwork.</p></div>
+          <div><h3>Production</h3><p>Leading assembly, payload integration and quality checks. We delivered a 100-UAV order in 20 days.</p></div>
+          <div><h3>Engineering</h3><p>Payload and structural integration in SolidWorks and CATIA, PID and EKF tuning, and bench-test checklists and crash reviews that cut repeat failures.</p></div>
         </div>
-        <dl class="tally">
-          <div><dt>200+</dt><dd>aircraft supplied to Indian Army units, in four FPV sizes and heavy-lift multirotors.</dd></div>
-          <div><dt>80+</dt><dd>field evaluations for GeM tenders, from &minus;30 &deg;C to +48 &deg;C.</dd></div>
-          <div><dt>5,000 m</dt><dd>above sea level at Menchuka, where the hexacopter made its payload drops.</dd></div>
-          <div><dt>40 min</dt><dd>endurance validated on heavy quadcopters and FPVs at Nyoma and Leh.</dd></div>
-          <div><dt>100</dt><dd>aircraft delivered in 20 days, with a team of six.</dd></div>
-          <div><dt>4th</dt><dd>in India at the SAE Drone Development Challenge 2022, with first prize for technical presentation.</dd></div>
+        <dl class="kit">
+          <div><dt>Mahajan and Pokhran</dt><dd>RF-jamming and GNSS-denied trials, flown by hand.</dd></div>
+          <div><dt>Nyoma and Leh</dt><dd>40-minute endurance validated on heavy quadcopters and FPVs.</dd></div>
+          <div><dt>Menchuka</dt><dd>Hexacopter payload drops up to 5,000 m above sea level.</dd></div>
+          <div><dt>Delhi</dt><dd>Environmental and EMC testing at a NABL-accredited lab.</dd></div>
         </dl>
       </section>
 
-      <a class="onward" href="ten-inch.html">
-        <span><span class="onward__label">Begin at the small end</span><span class="onward__to">10 inch</span></span>
-        <img src="craft/ten.png" alt="" loading="lazy" width="697" height="481">
-      </a>
+      <section class="band" id="aircraft">
+        <h2>Aircraft I have worked on</h2>
+        <p class="band__note">Built and tested with my team. Six sizes, smallest first: from a 10 inch FPV carrying 1 kg to a 100 kg lifter and a fixed-wing VTOL with 25 km of range.</p>
+        <ol class="climb">
+          <li><a href="ten-inch.html"><span class="climb__n">1</span><span class="climb__pic"><img src="craft/ten.png" alt="" loading="lazy" style="--s:0.46" width="697" height="481"></span><span class="climb__name">10 inch<span class="climb__what">FPV-class quadcopter</span></span><span class="climb__figs"><span><strong>1 kg</strong>payload</span><span><strong>5 km</strong>range</span></span></a></li>
+          <li><a href="thirteen-inch.html"><span class="climb__n">2</span><span class="climb__pic"><img src="craft/thirteen.png" alt="" loading="lazy" style="--s:0.55" width="827" height="537"></span><span class="climb__name">13 inch<span class="climb__what">FPV-class quadcopter</span></span><span class="climb__figs"><span><strong>3 kg</strong>payload</span><span><strong>7.5 km</strong>range</span></span></a></li>
+          <li><a href="quadcopter.html"><span class="climb__n">3</span><span class="climb__pic"><img src="craft/quad.png" alt="" loading="lazy" style="--s:0.7" width="879" height="464"></span><span class="climb__name">Quadcopter<span class="climb__what">Heavy-lift, 20 kg payload</span></span><span class="climb__figs"><span><strong>20 kg</strong>payload</span><span><strong>10 km</strong>range</span></span></a></li>
+          <li><a href="hexacopter.html"><span class="climb__n">4</span><span class="climb__pic"><img src="craft/hexa.png" alt="" loading="lazy" style="--s:0.82" width="981" height="373"></span><span class="climb__name">Hexacopter<span class="climb__what">Long endurance, 8 kg payload</span></span><span class="climb__figs"><span><strong>8 kg</strong>payload</span><span><strong>15 km</strong>range</span></span></a></li>
+          <li><a href="octacopter.html"><span class="climb__n">5</span><span class="climb__pic"><img src="craft/octa.png" alt="" loading="lazy" style="--s:0.9" width="731" height="286"></span><span class="climb__name">Octacopter<span class="climb__what">Coaxial, 100 kg take-off weight</span></span><span class="climb__figs"><span><strong>50 kg</strong>payload</span><span><strong>5 km</strong>range</span></span></a></li>
+          <li><a href="vtol.html"><span class="climb__n">6</span><span class="climb__pic"><img src="craft/vtol.png" alt="" loading="lazy" style="--s:1" width="945" height="282"></span><span class="climb__name">Fixed-wing VTOL<span class="climb__what">25 km range</span></span><span class="climb__figs"><span><strong>25 km</strong>range</span></span></a></li>
+        </ol>
+        <a class="more" href="gallery.html">All pictures and videos in the gallery</a>
+      </section>
+
+      <section class="band">
+        <h2>What I work with</h2>
+        <dl class="kit">
+          <div><dt>Aircraft</dt><dd>Heavy-lift quadcopters and hexacopters, FPV airframes from 5 to 13 inch, hybrid VTOL, fixed-wing and agriculture UAS.</dd></div>
+          <div><dt>Integration and avionics</dt><dd>ArduPilot and PX4, flight controller and propulsion validation, PID and EKF tuning, telemetry and C2 datalinks.</dd></div>
+          <div><dt>Flight test</dt><dd>GNSS-denied manual flying, RF-jamming trials, high-altitude testing, flight planning, crash root-cause analysis and fleet maintenance.</dd></div>
+          <div><dt>Design and analysis</dt><dd>SolidWorks, CATIA V5, ANSYS Workbench for CFD and FEA, XFLR5 and structural design.</dd></div>
+          <div><dt>Manufacturing</dt><dd>Carbon-fibre assemblies, CNC aluminium 6061 parts, 3D printing, composite fabrication and bench quality checks.</dd></div>
+          <div><dt>Certification</dt><dd>Drone Rules 2021 and DGCA type certification, technical files, and environmental and EMC standards IS 9000, IEC 60068 and IEC 61000.</dd></div>
+          <div><dt>Leading</dt><dd>Team building, project management, GeM tender evaluation, OEM certification support and military user liaison.</dd></div>
+        </dl>
+      </section>
+
+      <section class="band">
+        <h2>Education</h2>
+        <ol class="log">
+          <li><span class="log__when">2024</span><div><h3>B.Tech, Aeronautical Engineering</h3><p>Institute of Aeronautical Engineering, JNTUH. CGPA 7.46.</p></div></li>
+          <li><span class="log__when">2020</span><div><h3>Intermediate, MPC</h3><p>Sri Chaitanya Junior College, TSBIE. 97.6%.</p></div></li>
+          <li><span class="log__when">2018</span><div><h3>SSC</h3><p>New Cambridge Grammar High School. 9.5 GPA.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="band band--last" id="contact">
+        <h2>Contact</h2>
+        <div class="prose">
+          <p><a class="reach" href="mailto:vashishtabolloju@gmail.com">vashishtabolloju@gmail.com</a></p>
+          <p>I am open to systems integration, flight-test, certification and UAS engineering roles in aerospace and defence.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn--solid" href="https://www.linkedin.com/in/vashishta-bolloju-3ab123356" target="_blank" rel="noopener">Open LinkedIn</a>
+          <a class="btn btn--line" href="cv/Vashishta_Bolloju_CV.pdf" download>Download CV</a>
+        </div>
+      </section>
       </div>
     </main>
 
